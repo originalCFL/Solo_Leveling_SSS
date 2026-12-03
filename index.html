@@ -541,7 +541,7 @@ var FX={
  tab:function(){tn(520,0,.07,'triangle',.12,780)},
  pop:function(){tn(660,0,.09,'sine',.14,990)},
  page:function(){ns(0,.12,.08,1800,'bandpass',600)},
- enter:function(){ns(0,.9,.12,300,'bandpass',3000);tn(110,0,1.2,'sawtooth',.12,220,.3);[N.C4,N.E4,N.G4,N.C5].forEach(function(f,i){tn(f,.5+i*.02,1.3,'triangle',.1)});tn(55,.5,1.2,'sine',.25)},
+ enter:function(){tn(220,0,.7,'sine',.10,880,.25);tn(330,.05,.7,'sine',.05,1320,.3);[N.C4,N.G4,N.C5,N.E5].forEach(function(f,k){tn(f,.55+k*.06,1.1,'triangle',.09)});tn(N.C6,.75,.9,'sine',.05)},
  complete:function(){arp([N.E5,N.G5,N.C6],.09,.28,'triangle',.2);tn(N.C6*2,.27,.35,'sine',.06)},
  lite:function(){arp([N.E5,N.A5],.1,.22,'sine',.16)},
  xp:function(){arp([N.G5,N.B5,N.E6,N.G6],.05,.16,'sine',.1)},
